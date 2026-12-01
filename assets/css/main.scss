@@ -1,0 +1,57 @@
+---
+---
+
+@charset "utf-8";
+
+// Preserve the existing theme and skin
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+// Custom project gallery
+.project-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+// Individual project cards
+.project-card {
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  padding: 12px;
+  min-width: 0;
+}
+
+// Consistent thumbnail dimensions
+.project-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+}
+
+// Consistent project titles
+.project-card h3 {
+  font-size: 0.9em;
+  min-height: 3em;
+  margin: 12px 0 8px;
+}
+
+// Project descriptions
+.project-card p {
+  font-size: 0.75em;
+  line-height: 1.5;
+}
+
+// Tablet layout
+@media (max-width: 1024px) {
+  .project-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+// Mobile layout
+@media (max-width: 600px) {
+  .project-gallery {
+    grid-template-columns: 1fr;
+  }
+}

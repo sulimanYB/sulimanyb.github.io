@@ -1,6 +1,7 @@
 ---
 title: "Predicting Song Genre"
 excerpt: "Music genre classification using K-Nearest Neighbours."
+category: "Machine Learning"
 header:
   teaser: /assets/images/predicting-song-genre/confusion_matrix.png
 ---

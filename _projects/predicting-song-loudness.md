@@ -1,6 +1,7 @@
 ---
 title: "Predicting Song Loudness"
 excerpt: "Song loudness prediction using Lasso regression."
+category: "Machine Learning"
 header:
   teaser: /assets/images/predicting-song-loudness/feature_importance.png
 ---
