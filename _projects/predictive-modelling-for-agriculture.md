@@ -1,6 +1,6 @@
 ---
 title: "Predictive Modelling for Agriculture"
-excerpt: "Multiclass crop classification using soil measurements, feature selection and optimised logistic regression."
+excerpt: "Crop classification using optimised logistic regression."
 category: "Machine Learning"
 header:
   teaser: /assets/images/predictive-modelling-for-agriculture/confusion_matrix.png
