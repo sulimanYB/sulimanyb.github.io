@@ -51,3 +51,7 @@ defaults:
     values:
       layout: single
       author_profile: true
+
+# Disable RSS feed
+atom_feed:
+  hide: true
