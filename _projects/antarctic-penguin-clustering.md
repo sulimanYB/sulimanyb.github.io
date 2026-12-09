@@ -1,51 +1,47 @@
 ---
 title: "Antarctic Penguin Clustering"
-excerpt: "Unsupervised learning using PCA and K-means clustering."
+excerpt: "Exploring penguin groupings using PCA and K-means."
 category: "Machine Learning"
 header:
   teaser: /assets/images/antarctic-penguin-clustering/kmeans_clustering.png
 ---
 
-## Project Overview
+## Overview
 
-An unsupervised machine learning project to identify groups of
-Antarctic penguins based on their physical characteristics and sex.
+Using PCA and K-means to identify groups of Antarctic penguins
+based on their physical measurements and sex.
 
-## Dataset
+## Data Preparation
 
-- 344 original observations.
-- Four numerical features and one categorical feature.
-- 332 observations retained after data cleaning.
+The original dataset contains 344 observations and five features.
+After removing missing values and invalid measurements and
+correcting the categorical data, 332 observations remained.
 
-## Methodology
-
-- Data cleaning and outlier removal.
-- Categorical encoding and feature standardisation.
-- Principal Component Analysis (PCA).
-- Cluster selection using the elbow method.
-- K-means clustering and cluster profiling.
+The features were standardised before applying PCA, which reduced
+the five features to three principal components while retaining
+94.61% of the variance.
 
 ## Elbow Method
+
+I selected four clusters because the reduction in inertia becomes
+less pronounced beyond this point.
 
 ![Elbow Method](/assets/images/antarctic-penguin-clustering/elbow_method.png)
 
 ## Clustering Results
 
+K-means was fitted using all three principal components.
+The plot below shows the first two.
+
 ![K-means Clustering](/assets/images/antarctic-penguin-clustering/kmeans_clustering.png)
 
-## Key Findings
+The clusters differed in their physical measurements, particularly
+body mass and flipper length. Each cluster contained exclusively
+male or female penguins, suggesting that sex strongly influenced
+the clustering.
 
-- Reduced five features to three principal components.
-- Retained 94.61% of the original variance.
-- Identified four clusters with distinct physical characteristics.
-- Each cluster consisted exclusively of male or female penguins.
-
-Without species labels, the clusters cannot be confirmed as
-distinct penguin species.
-
-## Technologies
-
-Python, Pandas, NumPy, Scikit-learn, Matplotlib and Seaborn.
+Without species labels, it is not possible to determine whether
+the clusters correspond to different species.
 
 ## GitHub Repository
 
