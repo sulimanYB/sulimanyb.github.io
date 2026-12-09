@@ -9,7 +9,7 @@ classes: wide
 Explore my practical projects in Data Science, Machine Learning,
 Natural Language Processing, Deep Learning and Applied AI.
 
-{% assign categories = "Machine Learning,Classical NLP,Deep Learning,Generative AI and LLMs,Model Deployment and MLOps" | split: "," %}
+{% assign categories = "Machine Learning,Classical NLP,Deep Learning,Transformers,Generative AI and LLMs,Model Deployment and MLOps" | split: "," %}
 
 {% for category in categories %}
 {% assign projects = site.projects | where: "category", category %}
