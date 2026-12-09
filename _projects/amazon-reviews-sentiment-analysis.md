@@ -26,20 +26,20 @@ A classical NLP project using TF-IDF and logistic regression to classify Amazon 
 
 ## Methodology
 
+- Data quality checks for missing values, duplicate reviews and conflicting labels.
+- Review length feature engineering.
 - Stratified 80/20 train-test split.
 - TF-IDF feature extraction using unigrams and bigrams.
 - Custom stop-word removal while preserving negations.
-- Review length feature engineering.
 - Feature transformation using ColumnTransformer.
-- Logistic regression classification.
-- Hyperparameter optimisation using GridSearchCV.
-- Five-fold cross-validation.
-- Scikit-learn pipeline to prevent feature extraction leakage.
+- Logistic regression with hyperparameter tuning and five-fold cross-validation.
+- Scikit-learn pipeline to prevent preprocessing leakage.
 
 ## Results
 
 | Metric | Score |
 |---|---:|
+| Best regularisation parameter (C) | 1 |
 | Cross-validation accuracy | 86.85% |
 | Test accuracy | 85.80% |
 | Macro precision | 0.8580 |
@@ -47,7 +47,9 @@ A classical NLP project using TF-IDF and logistic regression to classify Amazon 
 | Macro F1-score | 0.8579 |
 | ROC-AUC | 0.9296 |
 
-The model achieved similar classification performance across both sentiment classes.
+The model achieved similar performance across both sentiment classes.
+The small difference between cross-validation and test accuracy
+suggests good generalisation.
 
 ## Confusion Matrix
 
