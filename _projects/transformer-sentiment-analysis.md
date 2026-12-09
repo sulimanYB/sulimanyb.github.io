@@ -39,7 +39,7 @@ Amazon reviews.
 | Macro F1 | 0.8579 | 0.8313 | 0.8938 |
 | Inference time | 0.104 s | 0.263 s | 7.267 s |
 
-![Model Comparison](/assets/images/transformer-sentiment/model_comparison.png)
+![Model Comparison](/assets/images/transformer-sentiment/model_comparison.png?v=2)
 
 ![Confusion Matrices](/assets/images/transformer-sentiment/confusion_matrices.png)
 
