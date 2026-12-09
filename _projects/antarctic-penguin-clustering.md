@@ -49,4 +49,4 @@ Python, Pandas, NumPy, Scikit-learn, Matplotlib and Seaborn.
 
 ## GitHub Repository
 
-[View source code](https://github.com/sulimanYB/Clustering_antarctic_penguin_species)
+[View source code](https://github.com/sulimanYB/Antarctic-Penguin-Clustering)
