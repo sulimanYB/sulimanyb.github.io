@@ -1,6 +1,6 @@
 ---
 title: "Transformer-Based Sentiment Analysis"
-excerpt: "Comparative evaluation of DistilBERT and Logistic Regression on Amazon Reviews."
+excerpt: "Comparative evaluation of Logistic Regression, CNN and DistilBERT on Amazon Reviews."
 category: Transformers
 header:
   teaser: /assets/images/transformer-sentiment/model_comparison.png
@@ -8,49 +8,65 @@ header:
 
 ## Overview
 
-This project compares an off-the-shelf DistilBERT sentiment
-classifier with an existing TF-IDF and Logistic Regression
-pipeline using 2,000 held-out Amazon reviews.
+This project compares three approaches to sentiment classification:
 
-No additional Transformer fine-tuning is performed.
+- Classical NLP: TF-IDF and Logistic Regression
+- Deep Learning: Word embeddings and CNN
+- Transformers: Pretrained DistilBERT
+
+The Logistic Regression and CNN models were developed in
+separate projects and are reused without retraining.
+
+All three models are evaluated on the same 2,000 held-out
+Amazon reviews.
 
 ## Methodology
 
-- Reuse of the existing classical NLP classification pipeline
-- Pretrained DistilBERT model fine-tuned on SST-2
-- Tokenisation and GPU-based batch inference
+- Reuse of the trained Logistic Regression and CNN models
+- Pretrained DistilBERT fine-tuned on SST-2
+- Text preprocessing and batch inference
 - Classification performance comparison
 - Inference speed and throughput comparison
 - Qualitative error analysis
 
 ## Results
 
-| Metric | Logistic Regression | DistilBERT |
-|---|---:|---:|
-| Accuracy | 85.80% | 89.40% |
-| Macro precision | 0.8580 | 0.8951 |
-| Macro recall | 0.8579 | 0.8935 |
-| Macro F1 | 0.8579 | 0.8938 |
-| Inference time | 0.098 s | 7.237 s |
+| Metric | Logistic Regression | CNN | DistilBERT |
+|---|---:|---:|---:|
+| Accuracy | 85.80% | 83.15% | 89.40% |
+| Macro precision | 0.8580 | 0.8318 | 0.8951 |
+| Macro recall | 0.8579 | 0.8312 | 0.8935 |
+| Macro F1 | 0.8579 | 0.8313 | 0.8938 |
+| Inference time | 0.104 s | 0.263 s | 7.267 s |
 
 ![Model Comparison](/assets/images/transformer-sentiment/model_comparison.png)
 
 ![Confusion Matrices](/assets/images/transformer-sentiment/confusion_matrices.png)
 
-DistilBERT improves accuracy by 3.6 percentage points
-and reduces classification errors by 25.4%.
+DistilBERT achieves the highest classification accuracy,
+while Logistic Regression provides the fastest inference
+and outperforms the CNN.
 
-Logistic Regression remains considerably faster,
-highlighting the trade-off between classification
-performance and computational efficiency.
+The relatively small training dataset may have limited
+the CNN's ability to learn effective word embeddings
+and sentiment patterns from scratch.
 
-The classifiers were trained on different datasets,
-and inference times were measured on different hardware.
+DistilBERT generalises well to Amazon Reviews despite
+being fine-tuned on movie reviews.
+
+The models have different training backgrounds, and inference
+times are based on single-run measurements using different
+hardware.
 
 ## Technologies
 
 Python, PyTorch, Hugging Face Transformers, scikit-learn,
 pandas, Matplotlib.
+
+## Related Projects
+
+- [Amazon Reviews Sentiment Analysis](https://github.com/sulimanYB/Amazon-Reviews-Sentiment-Analysis)
+- [CNN-Based Sentiment Analysis with PyTorch](https://github.com/sulimanYB/CNN-Based-Sentiment-Analysis-PyTorch)
 
 ## GitHub Repository
 
