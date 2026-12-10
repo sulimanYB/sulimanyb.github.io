@@ -37,17 +37,28 @@ author:
 include:
   - _pages
 
-# Project collection
+# Project collections
 collections:
   projects:
     output: true
     permalink: /projects/:name/
+
+  research_projects:
+    output: true
+    permalink: /research-projects/:name/
 
 # Default project settings
 defaults:
   - scope:
       path: ""
       type: projects
+    values:
+      layout: single
+      author_profile: true
+
+  - scope:
+      path: ""
+      type: research_projects
     values:
       layout: single
       author_profile: true
