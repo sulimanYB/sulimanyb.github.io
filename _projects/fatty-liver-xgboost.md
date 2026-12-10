@@ -1,7 +1,7 @@
 ---
 title: "Fatty Liver Disease Prediction Using XGBoost"
 excerpt: "Classification of hepatic steatosis using NHANES clinical data, XGBoost and SHAP."
-category: Classical Machine Learning
+category: Machine Learning
 header:
   teaser: /assets/images/fatty-liver-xgboost/hyperparameter_surface.png
 ---
