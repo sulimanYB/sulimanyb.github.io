@@ -1,4 +1,3 @@
-
 ---
 title: "Automatic Artefact Detection in Physiological Signals Using Fuzzy Logic and Machine Learning"
 excerpt: "Physiological waveform analysis and automatic artefact detection using knowledge-based fuzzy logic and adaptive neuro-fuzzy machine learning."
