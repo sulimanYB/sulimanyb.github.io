@@ -1,7 +1,7 @@
 ---
 title: "Transformer-Based Text Generation"
 excerpt: "Comparative evaluation of Transformer-based text generation strategies using GPT-2, PyTorch and Hugging Face."
-category: Generative AI and LLMs
+category: Transformers
 collection: projects
 header:
   teaser: /assets/images/transformer-text-generation/generation_evaluation.png
